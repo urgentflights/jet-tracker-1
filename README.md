@@ -36,6 +36,17 @@ Everything except `/healthz`, `/login`, `/signup` and the app icons needs a sign
   SameSite=Lax cookie signed with `SESSION_SECRET` (only its SHA-256 is stored); 30 days with "keep me signed
   in", else 12 h. POSTs must be same-origin (Origin/Referer check). Sign-in is limited to 10 tries per email and
   20 per IP per 15 min; sign-up to 10 per IP per hour.
+- **Forgot password:** `/login` → *Forgot password?* → `/forgot` (always the same "if an account exists…"
+  reply; 5 requests per IP per 15 min, 3 emails per address per hour). Links are `/reset?token=…`: random,
+  single-use, 1 hour, only the SHA-256 is stored (kind `reset` in the auth stores); a newer link cancels older ones.
+  Resetting signs the person out everywhere; active users are then signed in, pending users stay pending,
+  restricted or deleted users can't use links (restricting cancels them). On `/admin` every non-restricted
+  user has a **Reset link** button that makes a one-time link for the admin to send himself.
+- **Email (optional, `mailer.py`):** set ONE of `RESEND_API_KEY`, `BREVO_API_KEY`, `SENDGRID_API_KEY` plus
+  `MAIL_FROM` (e.g. `ParaFlight Jet Tracker <no-reply@paraflight.aero>`), or `SMTP_HOST`/`SMTP_PORT`/
+  `SMTP_USER`/`SMTP_PASS`/`SMTP_FROM`. Render free web services block outbound SMTP ports 25/465/587, so use an
+  HTTPS API (or an SMTP relay on port 2525). Set `PUBLIC_URL` if the site moves off its Render URL. With no mail
+  configured, the forgot page tells people to ask the site admin for a reset link. `/healthz` shows `mail`.
 - `POST /api/account/delete` `{"password": ...}` – a signed-in user deletes their own account (not the admin).
 - Storage: table `jt_auth` in Postgres + hashes `jt:auth:*` in Key Value + `data/runtime/auth.json`; newest
   record wins, deletions are kept as tombstones.

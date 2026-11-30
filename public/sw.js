@@ -2,8 +2,8 @@
 // The app needs a signed-in user, so pages are never served from cache: navigations, /api/*, sign-in/sign-up/admin
 // always go to the network (the server checks the session). Only static assets fetched while signed in are cached,
 // for speed. Signing out sends Clear-Site-Data, which also empties this cache.
-const C = 'jt1-v15';
-const NOCACHE = /^\/(api\/|login|signup|logout|admin|healthz)/;
+const C = 'jt1-v16';
+const NOCACHE = /^\/(api\/|login|signup|logout|admin|healthz|forgot|reset)/;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C).map(x => caches.delete(x))))); self.clients.claim(); });
 self.addEventListener('fetch', e => {

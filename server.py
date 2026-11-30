@@ -7,7 +7,7 @@ import json, math, os, re, sys, threading, time, urllib.request, urllib.parse, g
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from store import Store
 import http.cookies
-import auth as A, auth_pages as P
+import auth as A, auth_pages as P, mailer
 import datetime, csv, io
 try:
     from zoneinfo import ZoneInfo; TZ_NY = ZoneInfo('America/New_York')
@@ -489,7 +489,7 @@ def health():
             'aircraftHeardLastPoll': state.get('lastCount'), 'trackedTails': len(fleet['tails']), 'polls': state['polls'],
             'pollErrors': state['pollErrors'], 'uptimeSec': round(now - state['started']), 'events': len(events),
             'sources': {n: {'fails': h['fails'], 'backoffSec': max(0, round(h['retryAt'] - now)), 'lastOkAgeSec': round(now - h['lastOk']) if h['lastOk'] else None, 'lastError': h['lastError']} for n, h in src_health.items()},
-            'storage': store.describe(), 'authStorage': AUTH.health()}
+            'storage': store.describe(), 'authStorage': AUTH.health(), 'mail': mailer.provider() if mailer.configured() else None}
 
 class H(SimpleHTTPRequestHandler):
     def __init__(s, *a, **k): super().__init__(*a, directory=PUB, **k)
@@ -502,7 +502,7 @@ class H(SimpleHTTPRequestHandler):
         s.send_header('Content-Length', str(len(b))); s.end_headers(); s.wfile.write(b)
     def end_headers(s):
         if not getattr(s, '_cc', False) and not s.path.startswith('/api/') and s.path != '/healthz': s.send_header('Cache-Control', 'private, no-cache')
-        s.send_header('X-Content-Type-Options', 'nosniff'); s.send_header('X-Frame-Options', 'DENY'); s.send_header('Referrer-Policy', 'same-origin')
+        s.send_header('X-Content-Type-Options', 'nosniff'); s.send_header('X-Frame-Options', 'DENY'); s.send_header('Referrer-Policy', 'same-origin')  # never sends the reset token off-site; no-referrer would make browsers send Origin: null on POST
         super().end_headers()
     # ---- auth helpers
     def cookie(s, name):
@@ -577,6 +577,35 @@ class H(SimpleHTTPRequestHandler):
                 return s.send_html(P.message_page('Thanks for signing up', 'Your account is waiting for the site admin to approve it. You can sign in once it is approved.'))
             tok, age = AUTH.new_session(u['id'], f.get('remember') == '1')
             return s.redirect('/', [('Set-Cookie', s.cookie_hdr(tok, age))])
+        if path == '/forgot':
+            f = s.form(); email = (f.get('email') or '').strip().lower()[:200]; ok = mailer.configured()
+            if AUTH.limited('forgot-ip:' + s.ip(), 5, 900) or AUTH.limited('forgot-all', 100, 3600):
+                return s.send_html(P.forgot_page(mail_ok=ok, email=email, err='Too many requests. Wait 15 minutes and try again.'), 429)
+            u = AUTH.by_email(email)
+            # same response whether or not the email is registered; at most 3 emails per address per hour
+            if ok and u and u['status'] != 'restricted' and not AUTH.limited('forgot-em:' + email, 3, 3600):
+                tok = AUTH.new_reset(u['id'], 'self')
+                if tok:
+                    link = public_base(s) + '/reset?token=' + tok
+                    mailer.send_async(u['email'], 'Reset your ParaFlight Jet Tracker password',
+                        f"Hi {u['name']},\n\nSomeone (hopefully you) asked to reset the password for your ParaFlight Jet Tracker account.\n\n"
+                        f"Choose a new password here (the link works once, for 1 hour):\n{link}\n\nIf you didn't ask for this, ignore this email; your password stays the same.\n",
+                        P.reset_email_html(u['name'], link))
+            return s.send_html(P.forgot_page(done=True, mail_ok=ok))
+        if path == '/reset':
+            f = s.form(); tok = f.get('token') or ''
+            if AUTH.limited('reset-ip:' + s.ip(), 20, 900): return s.send_html(P.reset_invalid_page(), 429)
+            u0 = AUTH.check_reset(tok)
+            if not u0: return s.send_html(P.reset_invalid_page(), 400)
+            if (f.get('password') or '') != (f.get('password2') or ''): return s.send_html(P.reset_page(tok, u0['name'], "The two passwords don't match."), 400)
+            u, err = AUTH.use_reset(tok, f.get('password') or '')
+            if err: return s.send_html(P.reset_page(tok, u0['name'], err) if AUTH.check_reset(tok) else P.reset_invalid_page(), 400)
+            if u['status'] != 'active':
+                return s.send_html(P.message_page('Password updated', 'Your new password is saved. Your account is still waiting for the site admin to approve it; you can sign in once it is approved.'),
+                                   headers=[('Set-Cookie', s.cookie_hdr('', 0))])
+            tok2, age = AUTH.new_session(u['id'], False)
+            u = dict(u, lastLogin=time.time()); AUTH._write('user', u['id'], u)
+            return s.redirect('/', [('Set-Cookie', s.cookie_hdr(tok2, age))])
         if path == '/logout':
             AUTH.end_session(s.cookie(A.COOKIE))
             return s.redirect('/login?out=1', [('Set-Cookie', s.cookie_hdr('', 0)), ('Clear-Site-Data', '"cache"')])
@@ -603,6 +632,10 @@ class H(SimpleHTTPRequestHandler):
                 if uid == u['id']: return s.send_json({'error': "you can't change your own account"}, 400)
                 t = AUTH.user(uid)
                 if not t: return s.send_json({'error': 'no such user'}, 404)
+                if act == 'resetlink':
+                    if t['status'] == 'restricted': return s.send_json({'error': 'restore this account first'}, 400)
+                    tok = AUTH.new_reset(uid, 'admin:' + u['id']); log('admin', u['id'], 'resetlink', uid)
+                    return s.send_json({'ok': True, 'link': public_base(s) + '/reset?token=' + tok, 'expires': time.time() + A.RESET_S})
                 if act in ('approve', 'restore'): AUTH.set_status(uid, 'active')
                 elif act == 'restrict': AUTH.set_status(uid, 'restricted')
                 elif act == 'delete': AUTH.delete_user(uid)
@@ -628,6 +661,11 @@ class H(SimpleHTTPRequestHandler):
             if s.user(): return s.redirect('/')
             return s.send_html(P.signup_page())
         if path == '/logout': return s.redirect('/login')
+        if path == '/forgot': return s.send_html(P.forgot_page(mail_ok=mailer.configured()))
+        if path == '/reset':
+            tok = (q.get('token') or [''])[0]; u = AUTH.check_reset(tok)
+            if not u: return s.send_html(P.reset_invalid_page(), 400)
+            return s.send_html(P.reset_page(tok, u['name']))
         if path in PUBLIC_FILES: return super().do_GET()
         u = s.user()
         if not u:
@@ -692,9 +730,13 @@ AUTH = A.Auth(os.path.join(DATA, 'runtime', 'auth.json'))
 PUBLIC_FILES = {'/icon-192.png', '/icon-512.png', '/manifest.webmanifest', '/sw.js', '/favicon.ico', '/robots.txt'}
 MAX_FORM = 16 * 1024
 
+def public_base(h):
+    b = (os.environ.get('PUBLIC_URL') or os.environ.get('RENDER_EXTERNAL_URL') or '').rstrip('/')
+    return b or ('http://' + (h.headers.get('Host') or 'localhost'))
+
 def safe_next(n):
     n = (n or '/').strip()
-    if not n.startswith('/') or n.startswith('//') or '\\' in n or n.startswith('/login') or n.startswith('/signup') or n.startswith('/logout'): return '/'
+    if not n.startswith('/') or n.startswith('//') or '\\' in n or n.startswith('/login') or n.startswith('/signup') or n.startswith('/logout') or n.startswith('/reset') or n.startswith('/forgot'): return '/'
     return n[:500]
 
 def keepalive():

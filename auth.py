@@ -33,6 +33,13 @@ def check_pw(pw, stored):
     except Exception: return False
 _DUMMY = hash_pw(secrets.token_hex(8))  # equalises timing for unknown emails
 
+def pw_problem(pw):
+    if len(pw or '') < 8: return 'Password must be at least 8 characters.'
+    if len(pw) > 256: return 'Password is too long.'
+    return None
+
+RESET_S = int(os.environ.get('RESET_TTL_S') or 3600)  # 1 hour (override only for tests)
+
 # ---------------------------------------------------------------- backends
 class PGAuth(PG):
     SCHEMA = ["""CREATE TABLE IF NOT EXISTS jt_auth (kind TEXT NOT NULL, id TEXT NOT NULL, updated DOUBLE PRECISION NOT NULL,
@@ -46,7 +53,7 @@ class PGAuth(PG):
     def purge(s, kind, id_): s.con.run('DELETE FROM jt_auth WHERE kind=:k AND id=:i', k=kind, i=id_)
 
 class KVAuth(KV):
-    KINDS = ('user', 'session', 'setting')
+    KINDS = ('user', 'session', 'setting', 'reset')
     def load_all(s):
         out = []
         for k in s.KINDS:
@@ -79,7 +86,7 @@ class Auth:
         if kv: s.backends.append(KVAuth(kv))
         s.backends.append(FileAuth(file_path))
         s.ok = {b.name: False for b in s.backends}; s.err = {b.name: None for b in s.backends}
-        s.recs = {'user': {}, 'session': {}, 'setting': {}}
+        s.recs = {'user': {}, 'session': {}, 'setting': {}, 'reset': {}}
         s.hits = {}  # rate limiting: key -> [timestamps]
 
     def start(s):
@@ -130,8 +137,9 @@ class Auth:
 
     def _expire(s):
         now = time.time()
-        with s.lock: dead = [i for i, r in s.recs['session'].items() if not r.get('deleted') and r.get('exp', 0) < now]
-        for i in dead: s._tomb('session', i)
+        for kind in ('session', 'reset'):
+            with s.lock: dead = [i for i, r in s.recs[kind].items() if not r.get('deleted') and r.get('exp', 0) < now]
+            for i in dead: s._tomb(kind, i)
 
     def health(s): return {b.name: {'ok': s.ok[b.name], 'error': s.err[b.name]} for b in s.backends}
 
@@ -153,8 +161,8 @@ class Auth:
         name = (name or '').strip()[:80]; email = (email or '').strip().lower()[:200]
         if not name: return None, 'Please enter your name.'
         if '@' not in email or '.' not in email.split('@')[-1] or ' ' in email: return None, 'Please enter a valid email address.'
-        if len(pw or '') < 8: return None, 'Password must be at least 8 characters.'
-        if len(pw) > 256: return None, 'Password is too long.'
+        e = pw_problem(pw)
+        if e: return None, e
         role = 'user'
         if email == ADMIN_EMAIL:
             want = os.environ.get('ADMIN_SETUP_CODE') or ''
@@ -184,10 +192,11 @@ class Auth:
         if not u: return False
         s._write('user', uid, dict(u, status=status))
         if status != 'active': s.kill_sessions(uid)
+        if status == 'restricted': s.cancel_resets(uid)
         return True
     def delete_user(s, uid):
         if not s.user(uid): return False
-        s.kill_sessions(uid); s._tomb('user', uid); return True
+        s.kill_sessions(uid); s.cancel_resets(uid); s._tomb('user', uid); return True
 
     # ---- sessions
     def new_session(s, uid, remember):
@@ -215,6 +224,38 @@ class Auth:
     def kill_sessions(s, uid):
         with s.lock: ids = [i for i, r in s.recs['session'].items() if r.get('uid') == uid and not r.get('deleted')]
         for i in ids: s._tomb('session', i)
+
+    # ---- password reset (single-use, 1 hour; only the token's SHA-256 is stored)
+    def new_reset(s, uid, by='self'):
+        u = s.user(uid)
+        if not u or u['status'] == 'restricted': return None
+        s.cancel_resets(uid)  # only the newest link works
+        tok = secrets.token_urlsafe(32)
+        s._write('reset', hashlib.sha256(tok.encode()).hexdigest(), {'uid': uid, 'created': time.time(), 'exp': time.time() + RESET_S, 'by': by})
+        log('reset link created', uid, 'by', by)
+        return tok
+    def _reset_rec(s, tok):
+        if not tok or len(tok) > 200: return None, None
+        rid = hashlib.sha256(tok.encode()).hexdigest(); r = s.recs['reset'].get(rid)
+        if not r or r.get('deleted') or r.get('exp', 0) < time.time(): return None, None
+        u = s.user(r['uid'])
+        if not u or u['status'] == 'restricted': return None, None
+        return rid, u
+    def check_reset(s, tok): return s._reset_rec(tok)[1]
+    def use_reset(s, tok, pw):
+        """Returns (user, error). Sets the password, burns the token and ends every existing session."""
+        with s.lock:
+            rid, u = s._reset_rec(tok)
+            if not u: return None, 'This reset link is invalid, already used or expired. Ask for a new one.'
+            e = pw_problem(pw)
+            if e: return None, e
+            s._tomb('reset', rid); s.cancel_resets(u['id'])
+            u = dict(u, pw=hash_pw(pw), pwChanged=time.time()); s._write('user', u['id'], u)
+        s.kill_sessions(u['id']); log('password reset', u['id'])
+        return u, None
+    def cancel_resets(s, uid):
+        with s.lock: ids = [i for i, r in s.recs['reset'].items() if r.get('uid') == uid and not r.get('deleted')]
+        for i in ids: s._tomb('reset', i)
 
     # ---- rate limiting (per key, sliding window)
     def limited(s, key, limit, window):
