@@ -192,6 +192,30 @@
    "color": "#2874a6",
    "cert": "EBFA",
    "certName": "Trans North Aviation, Ltd."
+  },
+  {
+   "id": "americanjet",
+   "name": "American Jet International",
+   "base": "HOU",
+   "color": "#7b1fa2",
+   "cert": "A8JA",
+   "certName": "American Jet International Corporation"
+  },
+  {
+   "id": "flightline",
+   "name": "Flightline",
+   "base": "NEW",
+   "color": "#455a64",
+   "cert": "3FFA",
+   "certName": "Flightline First, LLC"
+  },
+  {
+   "id": "airreldan",
+   "name": "Air Reldan",
+   "base": "ASD",
+   "color": "#00695c",
+   "cert": "HEBA",
+   "certName": "Air Reldan, Inc."
   }
  ],
  "tails": [
@@ -2499,6 +2523,204 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (EBFA, Nov 2026) + FAA registry",
    "note": "User asked to add Trans North's Cirrus because they use it for kidney boxes. N742LG is the SR22 on Trans North Aviation, Ltd.'s EBFA certificate (FAA Part 135 list, Nov 2026) + FAA registry."
+  },
+  {
+   "tail": "N5JE",
+   "hex": "a6360b",
+   "op": "americanjet",
+   "model": "King Air 350",
+   "faaModel": "BEECH B300",
+   "year": "1989",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N825BL",
+   "hex": "ab4392",
+   "op": "americanjet",
+   "model": "King Air 350",
+   "faaModel": "HAWKER BEECHCRAFT CORP B300",
+   "year": "2012",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N991W",
+   "hex": "add84e",
+   "op": "americanjet",
+   "model": "Bell 430",
+   "faaModel": "BELL HELICOPTER TEXTRON CANADA 430",
+   "year": "2007",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N401HT",
+   "hex": "a4b119",
+   "op": "americanjet",
+   "model": "Citation S/II",
+   "faaModel": "CESSNA S550",
+   "year": "1986",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N740JM",
+   "hex": "a9f35e",
+   "op": "americanjet",
+   "model": "Citation S/II",
+   "faaModel": "CESSNA S550",
+   "year": "1985",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N750JM",
+   "hex": "aa1add",
+   "op": "americanjet",
+   "model": "Citation S/II",
+   "faaModel": "CESSNA S550",
+   "year": "1985",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N126LW",
+   "hex": "a06b0b",
+   "op": "americanjet",
+   "model": "Citation Excel",
+   "faaModel": "CESSNA 560XL",
+   "year": "2001",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N300FM",
+   "hex": "a31fdb",
+   "op": "americanjet",
+   "model": "Phenom 300",
+   "faaModel": "EMBRAER EXECUTIVE AIRCRAFT INC EMB-505",
+   "year": "2024",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N161JC",
+   "hex": "a0f630",
+   "op": "americanjet",
+   "model": "Gulfstream G150",
+   "faaModel": "ISRAEL AEROSPACE INDUSTRIESLTD GULFSTREAM G150",
+   "year": "2008",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N325ER",
+   "hex": "a38157",
+   "op": "americanjet",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2007",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N360SN",
+   "hex": "a40de9",
+   "op": "americanjet",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2008",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N516BS",
+   "hex": "a677e3",
+   "op": "americanjet",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2007",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N74HT",
+   "hex": "a9f0f2",
+   "op": "americanjet",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2007",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N814TS",
+   "hex": "ab19f2",
+   "op": "americanjet",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2007",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (A8JA, Nov 2026) + FAA registry",
+   "note": "User asked for American Jet based in HOU with a bunch of Lear 60s. Certificate is American Jet International Corporation (A8JA), based at Houston Hobby (HOU); they also have a Dallas Love Field presence. They brand as American Jet International (americanjetintl.com) and some listings also call the certificate Million Air Charter. American Jet Charter, Inc. (TLSA) is a different operator and was not added."
+  },
+  {
+   "tail": "N901FF",
+   "hex": "ac7366",
+   "op": "flightline",
+   "model": "King Air 200",
+   "faaModel": "BEECH 200",
+   "year": "1980",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (3FFA, Nov 2026) + FAA registry",
+   "note": "User asked for Flightline, a Part 135 operator, with no other details. The only Part 135 certificate with Flightline in the name is Flightline First, LLC (3FFA), based at New Orleans Lakefront (NEW). Their site (flightlinefirst.com) offers 24/7 medical/specimen transport, which fits the organ and medical work Sim uses."
+  },
+  {
+   "tail": "N573CM",
+   "hex": "a759cc",
+   "op": "flightline",
+   "model": "Citation CJ1",
+   "faaModel": "CESSNA 525",
+   "year": "1999",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (3FFA, Nov 2026) + FAA registry",
+   "note": "User asked for Flightline, a Part 135 operator, with no other details. The only Part 135 certificate with Flightline in the name is Flightline First, LLC (3FFA), based at New Orleans Lakefront (NEW). Their site (flightlinefirst.com) offers 24/7 medical/specimen transport, which fits the organ and medical work Sim uses."
+  },
+  {
+   "tail": "N800CU",
+   "hex": "aae222",
+   "op": "flightline",
+   "model": "Citation CJ3",
+   "faaModel": "CESSNA 525B",
+   "year": "2008",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (3FFA, Nov 2026) + FAA registry",
+   "note": "User asked for Flightline, a Part 135 operator, with no other details. The only Part 135 certificate with Flightline in the name is Flightline First, LLC (3FFA), based at New Orleans Lakefront (NEW). Their site (flightlinefirst.com) offers 24/7 medical/specimen transport, which fits the organ and medical work Sim uses."
+  },
+  {
+   "tail": "N427DM",
+   "hex": "a515f7",
+   "op": "airreldan",
+   "model": "King Air C90",
+   "faaModel": "BEECH C90",
+   "year": "1979",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (HEBA, Nov 2026) + FAA registry",
+   "note": "User asked for Air Reldan. Certificate is Air Reldan, Inc. (HEBA). Company and FAA address are at Slidell Municipal Airport (ASD), 62512 Airport Road, Bldg 16. The current FAA list has only the King Air C90; some directories also mention an F90, a Citation II and a Seneca that are not on the Nov 2026 list."
   }
  ]
 }
