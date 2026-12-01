@@ -216,6 +216,14 @@
    "color": "#00695c",
    "cert": "HEBA",
    "certName": "Air Reldan, Inc."
+  },
+  {
+   "id": "skysouth",
+   "name": "SkySouth Aviation",
+   "base": "BUY",
+   "color": "#0277bd",
+   "cert": "Z4TA",
+   "certName": "SkySouth Aviation, Inc."
   }
  ],
  "tails": [
@@ -2721,6 +2729,28 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (HEBA, Nov 2026) + FAA registry",
    "note": "User asked for Air Reldan. Certificate is Air Reldan, Inc. (HEBA). Company and FAA address are at Slidell Municipal Airport (ASD), 62512 Airport Road, Bldg 16. The current FAA list has only the King Air C90; some directories also mention an F90, a Citation II and a Seneca that are not on the Nov 2026 list."
+  },
+  {
+   "tail": "N30M",
+   "hex": "a31e0c",
+   "op": "skysouth",
+   "model": "Citation CJ1",
+   "faaModel": "CESSNA 525",
+   "year": "2003",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (Z4TA, Nov 2026) + FAA registry",
+   "note": "User asked for SkySouth based in FL, TX, NC. Certificate is SkySouth Aviation, Inc. (Z4TA). Company site (skysouth.com) and the FAA address put the only operating base and FBO at Burlington-Alamance Regional (BUY), NC. Florida and Texas appear as frequent charter destinations (Miami, Naples, Tampa, Dallas), not as bases. Southern Sky Aviation Charters, LLC (365A) is a different operator and was not added."
+  },
+  {
+   "tail": "N90KM",
+   "hex": "ac6dc0",
+   "op": "skysouth",
+   "model": "Citation CJ3",
+   "faaModel": "CESSNA 525B",
+   "year": "2006",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (Z4TA, Nov 2026) + FAA registry",
+   "note": "User asked for SkySouth based in FL, TX, NC. Certificate is SkySouth Aviation, Inc. (Z4TA). Company site (skysouth.com) and the FAA address put the only operating base and FBO at Burlington-Alamance Regional (BUY), NC. Florida and Texas appear as frequent charter destinations (Miami, Naples, Tampa, Dallas), not as bases. Southern Sky Aviation Charters, LLC (365A) is a different operator and was not added."
   }
  ]
 }
