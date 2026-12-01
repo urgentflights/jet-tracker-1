@@ -224,6 +224,14 @@
    "color": "#0277bd",
    "cert": "Z4TA",
    "certName": "SkySouth Aviation, Inc."
+  },
+  {
+   "id": "skyx",
+   "name": "Sky X",
+   "base": "HDC",
+   "color": "#8d6e63",
+   "cert": "SKCA",
+   "certName": "SKYX Corp."
   }
  ],
  "tails": [
@@ -2751,6 +2759,17 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (Z4TA, Nov 2026) + FAA registry",
    "note": "User asked for SkySouth based in FL, TX, NC. Certificate is SkySouth Aviation, Inc. (Z4TA). Company site (skysouth.com) and the FAA address put the only operating base and FBO at Burlington-Alamance Regional (BUY), NC. Florida and Texas appear as frequent charter destinations (Miami, Naples, Tampa, Dallas), not as bases. Southern Sky Aviation Charters, LLC (365A) is a different operator and was not added."
+  },
+  {
+   "tail": "N750BB",
+   "hex": "aa1a24",
+   "op": "skyx",
+   "model": "King Air 200",
+   "faaModel": "BEECH B200",
+   "year": "1983",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (SKCA, Nov 2026) + FAA registry",
+   "note": "User asked for Sky X based near HDC. Certificate is SKYX Corp. (SKCA). Company site (skyxaviation.com) and FAA listings put the base at Hammond Northshore Regional (HDC), 701/705 Industrial Park Rd, Hammond, LA. The current FAA list has one King Air B200; the company says more aircraft will be added."
   }
  ]
 }
