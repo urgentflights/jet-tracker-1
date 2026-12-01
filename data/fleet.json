@@ -232,6 +232,14 @@
    "color": "#8d6e63",
    "cert": "SKCA",
    "certName": "SKYX Corp."
+  },
+  {
+   "id": "selectjet",
+   "name": "SelectJet",
+   "base": "GPZ",
+   "color": "#d84315",
+   "cert": "EBMA",
+   "certName": "Northern Air Transport, Inc."
   }
  ],
  "tails": [
@@ -2770,6 +2778,50 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (SKCA, Nov 2026) + FAA registry",
    "note": "User asked for Sky X based near HDC. Certificate is SKYX Corp. (SKCA). Company site (skyxaviation.com) and FAA listings put the base at Hammond Northshore Regional (HDC), 701/705 Industrial Park Rd, Hammond, LA. The current FAA list has one King Air B200; the company says more aircraft will be added."
+  },
+  {
+   "tail": "N168HL",
+   "hex": "a11020",
+   "op": "selectjet",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1994",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EBMA, Nov 2026) + FAA registry",
+   "note": "User asked for Select Jet out of TPA. Certificate is Northern Air Transport, Inc. dba SelectJet (EBMA, callsign JSL). Company site (selectjet.biz) and the FAA address put headquarters at Grand Rapids–Itasca County (GPZ), 2000/2002 Airport Rd, Grand Rapids, MN. Business Air News also lists Columbia Metro (CAE) as a charter base. N169LJ flies most often from Tampa International (TPA), which is likely why they are known as out of TPA; TPA is not their published headquarters. They specialize in critical organ transport. Jet Select, LLC (U5QA / Vista America) is a different, much larger operator and was not added. A Cessna 210L (N94018) is registered to Northern Air Transport but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N169LJ",
+   "hex": "a11420",
+   "op": "selectjet",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EBMA, Nov 2026) + FAA registry",
+   "note": "User asked for Select Jet out of TPA. Certificate is Northern Air Transport, Inc. dba SelectJet (EBMA, callsign JSL). Company site (selectjet.biz) and the FAA address put headquarters at Grand Rapids–Itasca County (GPZ), 2000/2002 Airport Rd, Grand Rapids, MN. Business Air News also lists Columbia Metro (CAE) as a charter base. N169LJ flies most often from Tampa International (TPA), which is likely why they are known as out of TPA; TPA is not their published headquarters. They specialize in critical organ transport. Jet Select, LLC (U5QA / Vista America) is a different, much larger operator and was not added. A Cessna 210L (N94018) is registered to Northern Air Transport but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N640SD",
+   "hex": "a866cf",
+   "op": "selectjet",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1994",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EBMA, Nov 2026) + FAA registry",
+   "note": "User asked for Select Jet out of TPA. Certificate is Northern Air Transport, Inc. dba SelectJet (EBMA, callsign JSL). Company site (selectjet.biz) and the FAA address put headquarters at Grand Rapids–Itasca County (GPZ), 2000/2002 Airport Rd, Grand Rapids, MN. Business Air News also lists Columbia Metro (CAE) as a charter base. N169LJ flies most often from Tampa International (TPA), which is likely why they are known as out of TPA; TPA is not their published headquarters. They specialize in critical organ transport. Jet Select, LLC (U5QA / Vista America) is a different, much larger operator and was not added. A Cessna 210L (N94018) is registered to Northern Air Transport but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N793CJ",
+   "hex": "aac365",
+   "op": "selectjet",
+   "model": "Citation CJ1",
+   "faaModel": "CESSNA 525",
+   "year": "2000",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EBMA, Nov 2026) + FAA registry",
+   "note": "User asked for Select Jet out of TPA. Certificate is Northern Air Transport, Inc. dba SelectJet (EBMA, callsign JSL). Company site (selectjet.biz) and the FAA address put headquarters at Grand Rapids–Itasca County (GPZ), 2000/2002 Airport Rd, Grand Rapids, MN. Business Air News also lists Columbia Metro (CAE) as a charter base. N169LJ flies most often from Tampa International (TPA), which is likely why they are known as out of TPA; TPA is not their published headquarters. They specialize in critical organ transport. Jet Select, LLC (U5QA / Vista America) is a different, much larger operator and was not added. A Cessna 210L (N94018) is registered to Northern Air Transport but is not on the current FAA Part 135 list, so it was left off."
   }
  ]
 }
