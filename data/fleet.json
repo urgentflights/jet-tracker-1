@@ -240,6 +240,14 @@
    "color": "#d84315",
    "cert": "EBMA",
    "certName": "Northern Air Transport, Inc."
+  },
+  {
+   "id": "ponderosa",
+   "name": "Ponderosa Aviation",
+   "base": "SAD",
+   "color": "#33691e",
+   "cert": "EHSA",
+   "certName": "Ponderosa Aviation, LLC"
   }
  ],
  "tails": [
@@ -2822,6 +2830,193 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (EBMA, Nov 2026) + FAA registry",
    "note": "User asked for Select Jet out of TPA. Certificate is Northern Air Transport, Inc. dba SelectJet (EBMA, callsign JSL). Company site (selectjet.biz) and the FAA address put headquarters at Grand Rapids–Itasca County (GPZ), 2000/2002 Airport Rd, Grand Rapids, MN. Business Air News also lists Columbia Metro (CAE) as a charter base. N169LJ flies most often from Tampa International (TPA), which is likely why they are known as out of TPA; TPA is not their published headquarters. They specialize in critical organ transport. Jet Select, LLC (U5QA / Vista America) is a different, much larger operator and was not added. A Cessna 210L (N94018) is registered to Northern Air Transport but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N585RB",
+   "hex": "a789f4",
+   "model": "King Air 200",
+   "faaModel": "BEECH 200",
+   "year": "1979",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N411KC",
+   "hex": "a4d8bb",
+   "model": "King Air 200",
+   "faaModel": "BEECH B200",
+   "year": "1981",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N434CF",
+   "hex": "a53232",
+   "model": "Citation CJ2",
+   "faaModel": "CESSNA 525A",
+   "year": "2009",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N701EX",
+   "hex": "a958bf",
+   "model": "Citation CJ2",
+   "faaModel": "CESSNA 525A",
+   "year": "2007",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N67BE",
+   "hex": "a8d97d",
+   "model": "Citation II",
+   "faaModel": "CESSNA 550",
+   "year": "1989",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N197GB",
+   "hex": "a182c4",
+   "model": "Commander 690A",
+   "faaModel": "ROCKWELL INTERNATIONAL 690A",
+   "year": "1975",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N32WS",
+   "hex": "a36dfc",
+   "model": "Commander 690A",
+   "faaModel": "ROCKWELL INTERNATIONAL 690A",
+   "year": "1976",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N690AR",
+   "hex": "a92ac6",
+   "model": "Commander 690A",
+   "faaModel": "AERO COMMANDER 690A",
+   "year": "1974",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N690HB",
+   "hex": "a92b67",
+   "model": "Commander 690A",
+   "faaModel": "AERO COMMANDER 690A",
+   "year": "1974",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N127HJ",
+   "hex": "a06e6b",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1978",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N44NC",
+   "hex": "a54973",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1977",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N45AZ",
+   "hex": "a56fdb",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1977",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N690CP",
+   "hex": "a92af6",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1978",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N690FD",
+   "hex": "a92b37",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1977",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N751BR",
+   "hex": "aa1de9",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1977",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N79BE",
+   "hex": "aab5ca",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N93ME",
+   "hex": "ace468",
+   "model": "Commander 690B",
+   "faaModel": "ROCKWELL INTERNATIONAL 690B",
+   "year": "1977",
+   "op": "ponderosa",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
+   "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
   }
  ]
 }
