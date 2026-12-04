@@ -248,6 +248,22 @@
    "color": "#33691e",
    "cert": "EHSA",
    "certName": "Ponderosa Aviation, LLC"
+  },
+  {
+   "id": "internationaljet",
+   "name": "International Jet Charter",
+   "base": "ORF",
+   "color": "#5e35b1",
+   "cert": "UIJA",
+   "certName": "International Jet Charter, Inc."
+  },
+  {
+   "id": "apex",
+   "name": "Apex Aero",
+   "base": "HUM",
+   "color": "#1565c0",
+   "cert": "YBBA",
+   "certName": "Butler Aviation, Inc."
   }
  ],
  "tails": [
@@ -3017,6 +3033,160 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (EHSA, Nov 2026) + FAA registry",
    "note": "User asked for Ponderosa Aviation. Certificate is Ponderosa Aviation, LLC (EHSA), which also does business as Ponderosa Air Ambulance. Company site (ponderosaaviation.com) and the FAA address put the base at Safford Regional (SAD), 4500 E Aviation Way, Safford, AZ. They fly charter and air ambulance/medevac. Ponderosa Air LLC (1POA) is a different operator based at Republic Airport (FRG), Farmingdale, NY, flying five Vision Jets under the Flyte/Flewber brand, and was not added. Several Aero Commander 500s, a Beech 55 and a Cessna 182 are registered to Ponderosa Aviation but are not on the current FAA Part 135 list, so they were left off."
+  },
+  {
+   "tail": "N687SB",
+   "hex": "a91eca",
+   "model": "King Air 350",
+   "faaModel": "TEXTRON AVIATION INC B300",
+   "year": "2018",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N57MQ",
+   "hex": "a74d32",
+   "model": "Beechjet 400A",
+   "faaModel": "RAYTHEON AIRCRAFT COMPANY 400A",
+   "year": "2005",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N7191N",
+   "hex": "a9a004",
+   "model": "King Air C90GT",
+   "faaModel": "RAYTHEON AIRCRAFT COMPANY C90GT",
+   "year": "",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N91BB",
+   "hex": "ac946d",
+   "model": "Citation CJ1",
+   "faaModel": "CESSNA 525",
+   "year": "2001",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N444CU",
+   "hex": "a559be",
+   "model": "Citation CJ4",
+   "faaModel": "CESSNA 525C",
+   "year": "2010",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N805BL",
+   "hex": "aaf494",
+   "model": "Citation XLS+",
+   "faaModel": "CESSNA 560XL",
+   "year": "2011",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N901LK",
+   "hex": "ac73e7",
+   "model": "Citation VII",
+   "faaModel": "CESSNA 650",
+   "year": "1995",
+   "op": "internationaljet",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UIJA, Nov 2026) + FAA registry",
+   "note": "User asked for International Jet and gave tail N91BB. Certificate is International Jet Charter, Inc. (UIJA), callsign Hospital (HSP). FAA records and the company site (flyijc.com) put headquarters at Norfolk International (ORF), 6103 Burton Station Road, Norfolk, VA, with a second hub at Bessemer Airport (EKY), 900 Mitchell Field Road SE, Bessemer, AL. International Jet Aviation Services Inc. (CJPA) is a different operator and was not added."
+  },
+  {
+   "tail": "N111WH",
+   "hex": "a031e6",
+   "model": "Falcon 10",
+   "faaModel": "DASSAULT-BREGUET FALCON 10",
+   "year": "",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N716AP",
+   "hex": "a99265",
+   "model": "King Air 200",
+   "faaModel": "BEECH 200",
+   "year": "1978",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N985AP",
+   "hex": "adbdc5",
+   "model": "King Air 350",
+   "faaModel": "BEECHCRAFT CORP B300",
+   "year": "2013",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N790A",
+   "hex": "aab805",
+   "model": "King Air C90",
+   "faaModel": "BEECH C90",
+   "year": "1982",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N753GJ",
+   "hex": "aa25cd",
+   "model": "Citation Ultra",
+   "faaModel": "CESSNA 560",
+   "year": "1995",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N388BB",
+   "hex": "a4791d",
+   "model": "Falcon 50",
+   "faaModel": "DASSAULT AVIATION MYSTERE-FALCON 50",
+   "year": "1999",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N865PC",
+   "hex": "abe2b2",
+   "model": "Falcon 50EX",
+   "faaModel": "DASSAULT MYSTERE FALCON 50EX",
+   "year": "1998",
+   "op": "apex",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
+   "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
   }
  ]
 }
