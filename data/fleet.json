@@ -264,6 +264,14 @@
    "color": "#1565c0",
    "cert": "YBBA",
    "certName": "Butler Aviation, Inc."
+  },
+  {
+   "id": "paradigm",
+   "name": "Paradigm Jet Management",
+   "base": "MKG",
+   "color": "#c2185b",
+   "cert": "9PMA",
+   "certName": "Paradigm Jet Management, Inc."
   }
  ],
  "tails": [
@@ -3187,6 +3195,171 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (YBBA, Nov 2026) + FAA registry",
    "note": "User asked for Apex based in Louisiana. Certificate is Butler Aviation, Inc. (YBBA), which does business as Apex Aero and Apex Jet Center. Company site (apexjet.aero) and the FAA address put the base at Houma-Terrebonne (HUM), 211 Aviation Rd, Houma, LA. Apex Helicopters LLC (9XPA) is a different operator based at Houston Southwest (AXH) in Arcola, TX, and was not added. A King Air 200 (N20AE) is registered to Butler Aviation Inc. c/o Apex Aero but is not on the current FAA Part 135 list, so it was left off."
+  },
+  {
+   "tail": "N550AT",
+   "hex": "a6ff7d",
+   "model": "Challenger 350",
+   "faaModel": "BOMBARDIER INC BD-100-1A10",
+   "year": "2024",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N678MM",
+   "hex": "a8fa8f",
+   "model": "King Air 200",
+   "faaModel": "BEECH B200",
+   "year": "1981",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N530TM",
+   "hex": "a6b222",
+   "model": "Beechjet 400A",
+   "faaModel": "RAYTHEON AIRCRAFT COMPANY 400A",
+   "year": "2000",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N309CJ",
+   "hex": "a340fc",
+   "model": "Citation CJ2",
+   "faaModel": "CESSNA 525A",
+   "year": "2006",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N194ME",
+   "hex": "a1781f",
+   "model": "Citation CJ4",
+   "faaModel": "TEXTRON AVIATION INC 525C",
+   "year": "2017",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N335F",
+   "hex": "a3a8df",
+   "model": "Citation CJ4",
+   "faaModel": "CESSNA 525C",
+   "year": "2014",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N438TA",
+   "hex": "a54280",
+   "model": "Citation CJ4",
+   "faaModel": "CESSNA 525C",
+   "year": "",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N59JN",
+   "hex": "a79be3",
+   "model": "Citation CJ4",
+   "faaModel": "CESSNA 525C",
+   "year": "2010",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N158SK",
+   "hex": "a0e981",
+   "model": "Citation XLS+",
+   "faaModel": "TEXTRON AVIATION INC 560XL",
+   "year": "2019",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N529LL",
+   "hex": "a6ab62",
+   "model": "Citation XLS",
+   "faaModel": "CESSNA 560XL",
+   "year": "2005",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N688LB",
+   "hex": "a921eb",
+   "model": "Citation X",
+   "faaModel": "CESSNA 750",
+   "year": "1996",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N122VR",
+   "hex": "a05d0b",
+   "model": "Falcon 2000",
+   "faaModel": "DASSAULT AVIATION FALCON 2000",
+   "year": "2000",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N978X",
+   "hex": "ada36a",
+   "model": "Falcon 2000EX",
+   "faaModel": "DASSAULT AVIATION FALCON 2000EX",
+   "year": "2003",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N488B",
+   "hex": "a6066a",
+   "model": "Beechjet 400A",
+   "faaModel": "RAYTHEON AIRCRAFT COMPANY 400A",
+   "year": "",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N2121P",
+   "hex": "a1c379",
+   "model": "Learjet 75",
+   "faaModel": "LEARJET INC 45",
+   "year": "2015",
+   "op": "paradigm",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
+   "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
   }
  ]
 }
