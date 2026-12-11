@@ -280,6 +280,22 @@
    "color": "#c6ff00",
    "cert": "Z6ZA",
    "certName": "Zepp Air Inc"
+  },
+  {
+   "id": "atd",
+   "name": "ATD Flight Systems",
+   "base": "MKC",
+   "color": "#304ffe",
+   "cert": "Z1YA",
+   "certName": "ATD Flight Systems, LLC"
+  },
+  {
+   "id": "midcoast",
+   "name": "Mid-Coast Air Charter",
+   "base": "BTR",
+   "color": "#00c853",
+   "cert": "MM9A",
+   "certName": "Mid-Coast Air Charter, Inc."
   }
  ],
  "tails": [
@@ -3379,6 +3395,39 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (Z6ZA, Nov 2026) + FAA registry",
    "note": "User asked to add Zepp Air. The only Part 135 certificate matching that name is Zepp Air Inc (Z6ZA), which has one aircraft, Citation CJ1 N131PL. Charter directories (Business Air News, Virtual Hangar) list Zepp Air's base as Natchitoches Regional (IER), Natchitoches, LA; an older registry record also shows Zepp Air Inc in Natchez (?), LA. The aircraft is now registered to PD Aero LLC in Oronogo, MO, and flight trackers show it often at Joplin (JLN) as well as Natchitoches."
+  },
+  {
+   "tail": "N789KG",
+   "hex": "aab2dd",
+   "model": "Citation XLS",
+   "faaModel": "CESSNA 560XL",
+   "year": "2005",
+   "op": "atd",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (Z1YA, Nov 2026) + FAA registry",
+   "note": "User asked to add ATD at MKC airport (Kansas City Downtown). Certificate is ATD Flight Systems, LLC (Z1YA), which markets charter as ATD Air Charter. Its website (flyatd.com) and address, 10 NW Richards Rd, Kansas City, MO, put the base at Charles B. Wheeler Downtown Airport (MKC). The site also lists Citation XLS+ N560JE as available from January 2027, but that aircraft is on Jet Access Aviation's certificate (1JAA), not ATD's, so it was not added."
+  },
+  {
+   "tail": "N715MN",
+   "hex": "a98fc0",
+   "model": "Citation XLS+",
+   "faaModel": "CESSNA 560XL",
+   "year": "2009",
+   "op": "atd",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (Z1YA, Nov 2026) + FAA registry",
+   "note": "User asked to add ATD at MKC airport (Kansas City Downtown). Certificate is ATD Flight Systems, LLC (Z1YA), which markets charter as ATD Air Charter. Its website (flyatd.com) and address, 10 NW Richards Rd, Kansas City, MO, put the base at Charles B. Wheeler Downtown Airport (MKC). The site also lists Citation XLS+ N560JE as available from January 2027, but that aircraft is on Jet Access Aviation's certificate (1JAA), not ATD's, so it was not added."
+  },
+  {
+   "tail": "N501HK",
+   "hex": "a63e60",
+   "model": "King Air 200",
+   "faaModel": "BEECH 200",
+   "year": "1979",
+   "op": "midcoast",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (MM9A, Nov 2026) + FAA registry",
+   "note": "User asked to add Mid Coast in BTR. Certificate is Mid-Coast Air Charter, Inc. (MM9A), whose own site lists certificate MM9A and King Air 200 N501HK. The company site and charter directories put the base at Baton Rouge Metropolitan (BTR), 4490 Blanche Noyes Ave, Baton Rouge, LA."
   }
  ]
 }
