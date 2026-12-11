@@ -272,6 +272,14 @@
    "color": "#c2185b",
    "cert": "9PMA",
    "certName": "Paradigm Jet Management, Inc."
+  },
+  {
+   "id": "zeppair",
+   "name": "Zepp Air",
+   "base": "IER",
+   "color": "#c6ff00",
+   "cert": "Z6ZA",
+   "certName": "Zepp Air Inc"
   }
  ],
  "tails": [
@@ -3360,6 +3368,17 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (9PMA, Nov 2026) + FAA registry",
    "note": "User asked to add Paradigm Jet Management, found while checking SAT operators. Certificate is Paradigm Jet Management, Inc. (9PMA). The certificate's base is Muskegon, MI (MKG), and the company also has a hangar at San Antonio International (SAT), 347 Sandau Rd, where Falcon 2000 N122VR and Gulfstream IV N616CC are registered. Left off at the user's direction, pending their decision: Challenger 604 N622JD and Gulfstream IVs N178PT, N592RP and N616CC. N979DR is on the FAA Part 135 list as a Learjet 45, but that Learjet's registration was cancelled in July 2026 and exported to Mexico. N979DR is now reserved as the pending new number for Falcon 2000EX N978X (change authorized Nov 24, 2026), so it was not added as a separate aircraft."
+  },
+  {
+   "tail": "N131PL",
+   "hex": "a08038",
+   "model": "Citation CJ1",
+   "faaModel": "CESSNA 525",
+   "year": "1994",
+   "op": "zeppair",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (Z6ZA, Nov 2026) + FAA registry",
+   "note": "User asked to add Zepp Air. The only Part 135 certificate matching that name is Zepp Air Inc (Z6ZA), which has one aircraft, Citation CJ1 N131PL. Charter directories (Business Air News, Virtual Hangar) list Zepp Air's base as Natchitoches Regional (IER), Natchitoches, LA; an older registry record also shows Zepp Air Inc in Natchez (?), LA. The aircraft is now registered to PD Aero LLC in Oronogo, MO, and flight trackers show it often at Joplin (JLN) as well as Natchitoches."
   }
  ]
 }
