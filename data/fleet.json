@@ -296,6 +296,14 @@
    "color": "#00c853",
    "cert": "MM9A",
    "certName": "Mid-Coast Air Charter, Inc."
+  },
+  {
+   "id": "etcjets",
+   "name": "ETC Jets",
+   "base": "DWH",
+   "color": "#ff6d00",
+   "cert": "9S7A",
+   "certName": "South Florida Aviation Group LLC"
   }
  ],
  "tails": [
@@ -3428,6 +3436,94 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (MM9A, Nov 2026) + FAA registry",
    "note": "User asked to add Mid Coast in BTR. Certificate is Mid-Coast Air Charter, Inc. (MM9A), whose own site lists certificate MM9A and King Air 200 N501HK. The company site and charter directories put the base at Baton Rouge Metropolitan (BTR), 4490 Blanche Noyes Ave, Baton Rouge, LA."
+  },
+  {
+   "tail": "N378SF",
+   "hex": "a45319",
+   "model": "King Air 200",
+   "faaModel": "BEECH 200",
+   "year": "1978",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N928K",
+   "hex": "acdcc3",
+   "model": "King Air B200",
+   "faaModel": "RAYTHEON AIRCRAFT COMPANY B200",
+   "year": "1998",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N501CF",
+   "hex": "a63ddf",
+   "model": "Citation I/SP",
+   "faaModel": "CESSNA 501",
+   "year": "1979",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N193JC",
+   "hex": "a1741b",
+   "model": "Citation VI",
+   "faaModel": "CESSNA 650",
+   "year": "1991",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N651SF",
+   "hex": "a89207",
+   "model": "Citation III",
+   "faaModel": "CESSNA 650",
+   "year": "1984",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "Listed on the FAA Part 135 list as N404EJ (serial 650-0063). In the FAA registry that airframe is currently N651SF (Mode S hex A89207), with a pending number change to N404EJ authorized May 20, 2026, so it is tracked under N651SF. Owner is N444CW Partners LLC, Spring, TX. If the number change completes, the transponder code and tail will change; update then. User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N444CW",
+   "hex": "a559c0",
+   "model": "Citation III",
+   "faaModel": "CESSNA 650",
+   "year": "1984",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N650RT",
+   "hex": "a88e43",
+   "model": "Citation III",
+   "faaModel": "CESSNA 650",
+   "year": "1985",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N970JS",
+   "hex": "ad847e",
+   "model": "Citation X",
+   "faaModel": "CESSNA 750",
+   "year": "1999",
+   "op": "etcjets",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
+   "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
   }
  ]
 }
