@@ -304,6 +304,14 @@
    "color": "#ff6d00",
    "cert": "9S7A",
    "certName": "South Florida Aviation Group LLC"
+  },
+  {
+   "id": "royalflightclub",
+   "name": "Royal Flight Club",
+   "base": "DAL",
+   "color": "#aa00ff",
+   "cert": "LDIA",
+   "certName": "Century Aviation Inc"
   }
  ],
  "tails": [
@@ -3524,6 +3532,50 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (9S7A, Nov 2026) + FAA registry",
    "note": "User asked to add ETC Jets based at DWH. ETC Jets (also East Texas Charter), 7780 Eagle Ln, Spring, TX, at David Wayne Hooks (DWH), says its flights are operated by its affiliated air carrier South Florida Aviation Group LLC, FAA certificate 9S7A (9S7A699N). No Part 135 certificate is held under the name ETC Jets itself. Charter listings put the certificate's aircraft at DWH."
+  },
+  {
+   "tail": "N325JF",
+   "hex": "a381b1",
+   "model": "Citation III",
+   "faaModel": "CESSNA 650",
+   "year": "1990",
+   "op": "royalflightclub",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (LDIA, Nov 2026) + FAA registry",
+   "note": "User asked to add Royal Flight Club. RFC is a Dallas Love Field (DAL) charter brand, 3250 Love Field Dr, whose flights run under the operational control of Century Aviation, Inc. (FAA certificate LDIA, Van Nuys-based, 11 aircraft). flyrfc.com shows three jets: Citation III, Citation X and Citation VII. Of the Citation Xs on the certificate, N75HS and N78ZE are both Dallas-area, and the website doesn't say which is RFC's, so both are included. Other Century tails (Falcon 50s, Learjets) are registered to owners in Klamath Falls, Helena and Fort Lauderdale and were left off as not RFC's. King Air 350 N787DK is listed by ACE for RFC but is not on Century's FAA Part 135 list, so it was not added."
+  },
+  {
+   "tail": "N806SQ",
+   "hex": "aaf9c6",
+   "model": "Citation VII",
+   "faaModel": "CESSNA 650",
+   "year": "1996",
+   "op": "royalflightclub",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (LDIA, Nov 2026) + FAA registry",
+   "note": "User asked to add Royal Flight Club. RFC is a Dallas Love Field (DAL) charter brand, 3250 Love Field Dr, whose flights run under the operational control of Century Aviation, Inc. (FAA certificate LDIA, Van Nuys-based, 11 aircraft). flyrfc.com shows three jets: Citation III, Citation X and Citation VII. Of the Citation Xs on the certificate, N75HS and N78ZE are both Dallas-area, and the website doesn't say which is RFC's, so both are included. Other Century tails (Falcon 50s, Learjets) are registered to owners in Klamath Falls, Helena and Fort Lauderdale and were left off as not RFC's. King Air 350 N787DK is listed by ACE for RFC but is not on Century's FAA Part 135 list, so it was not added."
+  },
+  {
+   "tail": "N75HS",
+   "hex": "aa1870",
+   "model": "Citation X",
+   "faaModel": "CESSNA 750",
+   "year": "1998",
+   "op": "royalflightclub",
+   "confidence": "medium",
+   "source": "FAA Part 135 operator/aircraft list (LDIA, Nov 2026) + FAA registry",
+   "note": "User asked to add Royal Flight Club. RFC is a Dallas Love Field (DAL) charter brand, 3250 Love Field Dr, whose flights run under the operational control of Century Aviation, Inc. (FAA certificate LDIA, Van Nuys-based, 11 aircraft). flyrfc.com shows three jets: Citation III, Citation X and Citation VII. Of the Citation Xs on the certificate, N75HS and N78ZE are both Dallas-area, and the website doesn't say which is RFC's, so both are included. Other Century tails (Falcon 50s, Learjets) are registered to owners in Klamath Falls, Helena and Fort Lauderdale and were left off as not RFC's. King Air 350 N787DK is listed by ACE for RFC but is not on Century's FAA Part 135 list, so it was not added."
+  },
+  {
+   "tail": "N78ZE",
+   "hex": "aa9071",
+   "model": "Citation X",
+   "faaModel": "CESSNA 750",
+   "year": "1996",
+   "op": "royalflightclub",
+   "confidence": "medium",
+   "source": "FAA Part 135 operator/aircraft list (LDIA, Nov 2026) + FAA registry",
+   "note": "User asked to add Royal Flight Club. RFC is a Dallas Love Field (DAL) charter brand, 3250 Love Field Dr, whose flights run under the operational control of Century Aviation, Inc. (FAA certificate LDIA, Van Nuys-based, 11 aircraft). flyrfc.com shows three jets: Citation III, Citation X and Citation VII. Of the Citation Xs on the certificate, N75HS and N78ZE are both Dallas-area, and the website doesn't say which is RFC's, so both are included. Other Century tails (Falcon 50s, Learjets) are registered to owners in Klamath Falls, Helena and Fort Lauderdale and were left off as not RFC's. King Air 350 N787DK is listed by ACE for RFC but is not on Century's FAA Part 135 list, so it was not added."
   }
  ]
 }
