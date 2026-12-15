@@ -1,5 +1,5 @@
 # Render Blueprint. Its only purpose is to give the existing web service a DATABASE_URL that references the existing
-# free Postgres (fromDatabase), since the connection string cannot be read through the API. Settings mirror the
+# Postgres (fromDatabase), since the connection string cannot be read through the API. Settings mirror the
 # current service so adopting it changes nothing else.
 services:
   - type: web
@@ -23,7 +23,7 @@ services:
         sync: false
 databases:
   - name: jet-tracker-1-db
-    plan: free
+    plan: 0.1c-256mb   # paid $6/mo tier (the free tier expires after 30 days); disk size is left as is
     region: virginia
     databaseName: jet_tracker_1_db
     user: jet_tracker_1_db_user
