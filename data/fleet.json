@@ -320,6 +320,14 @@
    "color": "#00838f",
    "cert": "UQMA",
    "certName": "Midwest Flying Service, Inc."
+  },
+  {
+   "id": "skydance",
+   "name": "SkyDance Air",
+   "base": "ISM",
+   "color": "#ff4081",
+   "cert": "5KEA",
+   "certName": "Skydance Air Inc"
   }
  ],
  "tails": [
@@ -3661,6 +3669,39 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
    "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N16VJ",
+   "hex": "a0f139",
+   "model": "Cirrus Vision Jet SF50",
+   "faaModel": "CIRRUS DESIGN CORP SF50",
+   "year": "2020",
+   "op": "skydance",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (5KEA, Dec 2026) + FAA registry",
+   "note": "User asked to add SkyDance in FL and TX. This is Skydance Air Inc (skydanceair.com), FAA Part 135 certificate 5KEA, which flies only Cirrus SF50 Vision Jets. Its website lists two home bases: Kissimmee Gateway (ISM) near Orlando, FL, and David Wayne Hooks (DWH) in Houston, TX, with Los Angeles and Las Vegas announced as coming soon. The FAA's GL27 office in Sioux Falls, SD oversees the certificate. The other two SkyDance names on the FAA Part 135 list, Skydance Helicopters of Northern Nevada Inc (1SYA) and Skydance Aviation LLC (5K1A, Virginia), do not match FL and TX."
+  },
+  {
+   "tail": "N21VJ",
+   "hex": "a1b90d",
+   "model": "Cirrus Vision Jet SF50",
+   "faaModel": "CIRRUS DESIGN CORP SF50",
+   "year": "2020",
+   "op": "skydance",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (5KEA, Dec 2026) + FAA registry",
+   "note": "User asked to add SkyDance in FL and TX. This is Skydance Air Inc (skydanceair.com), FAA Part 135 certificate 5KEA, which flies only Cirrus SF50 Vision Jets. Its website lists two home bases: Kissimmee Gateway (ISM) near Orlando, FL, and David Wayne Hooks (DWH) in Houston, TX, with Los Angeles and Las Vegas announced as coming soon. The FAA's GL27 office in Sioux Falls, SD oversees the certificate. The other two SkyDance names on the FAA Part 135 list, Skydance Helicopters of Northern Nevada Inc (1SYA) and Skydance Aviation LLC (5K1A, Virginia), do not match FL and TX."
+  },
+  {
+   "tail": "N30VJ",
+   "hex": "a31edd",
+   "model": "Cirrus Vision Jet SF50",
+   "faaModel": "CIRRUS DESIGN CORP SF50",
+   "year": "2022",
+   "op": "skydance",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (5KEA, Dec 2026) + FAA registry",
+   "note": "User asked to add SkyDance in FL and TX. This is Skydance Air Inc (skydanceair.com), FAA Part 135 certificate 5KEA, which flies only Cirrus SF50 Vision Jets. Its website lists two home bases: Kissimmee Gateway (ISM) near Orlando, FL, and David Wayne Hooks (DWH) in Houston, TX, with Los Angeles and Las Vegas announced as coming soon. The FAA's GL27 office in Sioux Falls, SD oversees the certificate. The other two SkyDance names on the FAA Part 135 list, Skydance Helicopters of Northern Nevada Inc (1SYA) and Skydance Aviation LLC (5K1A, Virginia), do not match FL and TX."
   }
  ]
 }
