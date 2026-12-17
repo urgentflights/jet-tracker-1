@@ -328,6 +328,14 @@
    "color": "#ff4081",
    "cert": "5KEA",
    "certName": "Skydance Air Inc"
+  },
+  {
+   "id": "jetvia",
+   "name": "Jetvia",
+   "base": "ELP",
+   "color": "#00b0ff",
+   "cert": "G41A",
+   "certName": "ATI Jet Inc."
   }
  ],
  "tails": [
@@ -3702,6 +3710,314 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (5KEA, Dec 2026) + FAA registry",
    "note": "User asked to add SkyDance in FL and TX. This is Skydance Air Inc (skydanceair.com), FAA Part 135 certificate 5KEA, which flies only Cirrus SF50 Vision Jets. Its website lists two home bases: Kissimmee Gateway (ISM) near Orlando, FL, and David Wayne Hooks (DWH) in Houston, TX, with Los Angeles and Las Vegas announced as coming soon. The FAA's GL27 office in Sioux Falls, SD oversees the certificate. The other two SkyDance names on the FAA Part 135 list, Skydance Helicopters of Northern Nevada Inc (1SYA) and Skydance Aviation LLC (5K1A, Virginia), do not match FL and TX."
+  },
+  {
+   "tail": "N882SC",
+   "hex": "ac26d6",
+   "model": "Learjet 35A",
+   "faaModel": "GATES LEAR JET 35",
+   "year": "1984",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N54NW",
+   "hex": "a6d6d4",
+   "model": "Learjet 55",
+   "faaModel": "LEARJET INC 55",
+   "year": "1982",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N824MG",
+   "hex": "ab40d1",
+   "model": "Learjet 55",
+   "faaModel": "GATES LEARJET CORP 55",
+   "year": "1984",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N189SB",
+   "hex": "a163ad",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2002",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N198HB",
+   "hex": "a18694",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N208BH",
+   "hex": "a1afdc",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N220MD",
+   "hex": "a1e218",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2002",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N276BG",
+   "hex": "a2bce6",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2004",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N317MP",
+   "hex": "a361f3",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1999",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N375BW",
+   "hex": "a4468c",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2001",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N404CD",
+   "hex": "a4bbb3",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2004",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N415SG",
+   "hex": "a4e84a",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2005",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N420KV",
+   "hex": "a4fc94",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N440MQ",
+   "hex": "a54bbf",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2006",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N448GL",
+   "hex": "a568f6",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N461MC",
+   "hex": "a59e68",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2005",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N491CP",
+   "hex": "a6140f",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1998",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N600AJ",
+   "hex": "a7c748",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N600SJ",
+   "hex": "a7c8d8",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N601CN",
+   "hex": "a7cb35",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1996",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N60RL",
+   "hex": "a7c668",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N662AR",
+   "hex": "a8bbb7",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2001",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N696RB",
+   "hex": "a94279",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1996",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N812RP",
+   "hex": "ab124f",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "2000",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N924PS",
+   "hex": "acce5c",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1994",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N975LV",
+   "hex": "ad9746",
+   "model": "Learjet 60",
+   "faaModel": "LEARJET INC 60",
+   "year": "1998",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N372SC",
+   "hex": "a43ccc",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N711SE",
+   "hex": "a98159",
+   "model": "Learjet 60XR",
+   "faaModel": "LEARJET INC 60",
+   "year": "2010",
+   "op": "jetvia",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
+   "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
   }
  ]
 }
