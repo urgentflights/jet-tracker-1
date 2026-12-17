@@ -312,6 +312,14 @@
    "color": "#aa00ff",
    "cert": "LDIA",
    "certName": "Century Aviation Inc"
+  },
+  {
+   "id": "midwestflying",
+   "name": "Midwest Flying Service",
+   "base": "SHL",
+   "color": "#00838f",
+   "cert": "UQMA",
+   "certName": "Midwest Flying Service, Inc."
   }
  ],
  "tails": [
@@ -3587,6 +3595,72 @@
    "confidence": "high",
    "source": "FAA registry (serial FL-159) + owner confirmation",
    "note": "King Air 350 (serial FL-159) registered to Blue Skies 4 LLC, Staunton, VA. It is not on Century Aviation's FAA Part 135 list (cert LDIA), but a charter directory lists it for Royal Flight Club and Sim confirmed it belongs to Royal Flight Club, so it was added."
+  },
+  {
+   "tail": "N96DD",
+   "hex": "ad5a1c",
+   "model": "Citation CJ2",
+   "faaModel": "CESSNA 525A",
+   "year": "2002",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N624PL",
+   "hex": "a82669",
+   "model": "Citation II",
+   "faaModel": "CESSNA 550",
+   "year": "1982",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N28TX",
+   "hex": "a2cd61",
+   "model": "Citation VII",
+   "faaModel": "CESSNA 650",
+   "year": "1992",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N325RD",
+   "hex": "a3825e",
+   "model": "Citation VII",
+   "faaModel": "CESSNA 650",
+   "year": "1995",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N302TA",
+   "hex": "a3286a",
+   "model": "Cheyenne II",
+   "faaModel": "PIPER PA-31T",
+   "year": "1980",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
+  },
+  {
+   "tail": "N900TS",
+   "hex": "ac70e6",
+   "model": "Aztec (PA-23-250)",
+   "faaModel": "PIPER PA-23-250",
+   "year": "1974",
+   "op": "midwestflying",
+   "confidence": "high",
+   "source": "FAA Part 135 operator/aircraft list (UQMA, Dec 2026) + FAA registry",
+   "note": "User asked to add Midwest Flying in SD and IA. Certificate is Midwest Flying Service, Inc. (UQMA), 3020 Northwest Blvd, Sheldon, IA, at Sheldon Regional Airport (SHL). The company also keeps one aircraft in Brookings, SD (BKX), where four of its pilots are based. It flies mostly organ transplant transports. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), which adds the piston twin Piper Aztec N900TS compared with the Nov 2026 snapshot. The company website lists Citation VII N650AC, but it is not on the current FAA Part 135 list for UQMA and is registered to Ten X Express LLC in Fort Myers, FL, so it was not added."
   }
  ]
 }
