@@ -4018,6 +4018,17 @@
    "confidence": "high",
    "source": "FAA Part 135 operator/aircraft list (G41A, Dec 2026) + FAA registry",
    "note": "User asked to add Jetvia based in TX. Jetvia is the charter brand of ATI Jet Inc. (atijet.com says 'ATI Launches Jetvia'), FAA Part 135 certificate G41A, 7007 Boeing Dr at El Paso International (ELP), El Paso, TX. The FAA records the certificate as doing business as ATI Jet Executive Charter, Air Med El Paso, Jetvia, Bluebird and Littlebird. Tails come from the current FAA Part 135 list (downloaded Dec 17, 2026), 28 aircraft, checked in the FAA registry. jetvia.com says the Learjet 60 is the only type it flies, so the Learjet 35A N882SC and Learjet 55s N54NW and N824MG on the certificate may belong to ATI's other operations, but they were added under the rule to include every aircraft type."
+  },
+  {
+   "tail": "N650AC",
+   "hex": "a88cbd",
+   "model": "Citation VII",
+   "faaModel": "CESSNA 650",
+   "year": "1996",
+   "op": "midwestflying",
+   "confidence": "medium",
+   "source": "FAA registry + Midwest Flying Service website",
+   "note": "Citation VII (serial 650-7065). Listed on the Midwest Flying Service website, but not on UQMA's FAA Part 135 list. Registered to Ten X Express LLC in Fort Myers, FL. Sim confirmed on Dec 17 that it belongs with Midwest Flying, so it was added."
   }
  ]
 }
